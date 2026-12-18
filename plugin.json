@@ -1,0 +1,17 @@
+{
+  "name": "sal-voice-of-customer-product-bridge",
+  "displayName": "Quantifying Support and Sales Feedback for Product Prioritization (Lượng hóa phản hồi từ Sales và Support để ưu tiên lộ trình sản phẩm)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/sal-voice-of-customer-product-bridge",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Quantifying Support and Sales Feedback for Product Prioritization | Lượng hóa phản hồi từ Sales và Support để ưu tiên lộ trình sản phẩm - Chuyển hóa lý do từ chối mua hàng",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply sal-voice-of-customer-product-bridge (Lượng hóa phản hồi từ Sales và Support để ưu tiên lộ trình sản phẩm) to my current task",
+    "Validate inputs and checklist for sal-voice-of-customer-product-bridge"
+  ]
+}
